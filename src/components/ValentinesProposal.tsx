@@ -266,7 +266,7 @@ export default function ValentinesProposal() {
                 </div>
               </div>
 
-              {/* Spotify Playlist */}
+              {/* Spotify Playlist of me and chanchu*/}
               <div className="bg-gradient-to-br from-green-500/20 to-emerald-500/20 backdrop-blur-md rounded-3xl p-8 shadow-2xl border border-green-300/30 w-full max-w-xl">
                 <h3
                   className={`text-2xl lg:text-3xl font-semibold text-white text-center mb-4 ${playfairDisplay.className}`}
