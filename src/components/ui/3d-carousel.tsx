@@ -63,7 +63,7 @@ export function useMediaQuery(
 }
 
 // Generate array of 9 photos from game-photos directory
-const photoIndices = Array.from({ length: 7 }, (_, i) => i + 1)
+const photoIndices = Array.from({ length: 8 }, (_, i) => i + 1)
 
 const duration = 0.15
 const transition = { duration, ease: [0.32, 0.72, 0, 1] as const, filter: "blur(4px)" }
@@ -167,7 +167,7 @@ function ThreeDPhotoCarousel() {
   const [isCarouselActive, setIsCarouselActive] = useState(true)
   const controls = useAnimation()
   const cards = useMemo(
-    () => photoIndices.map((index) => `/game-photos/${index}.avif`),
+    () => photoIndices.map((index) => `/memory-lane-photos/${index}.avif`),
     []
   )
 

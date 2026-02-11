@@ -7,118 +7,82 @@
  */
 
 export interface Memory {
-  date: string;        // Display date (e.g., "Nov 15, 2023")
-  photoIndex: number;  // Photo file number (1-36)
-  title: string;       // Short title for the memory
-  trivia: string;      // Memory/trivia text shown on card back
+  date: string;        
+  photoIndex: number;  
+  title: string;       
+  trivia: string;      
 }
 
 export const memories: Memory[] = [
-  // EXAMPLE MEMORIES - Replace with your own!
+  // YOUR 7 MEMORIES - Edit the dates, titles, and trivia to match your photos!
+  
+  // 📸 PHOTO 1
   {
-    date: "Nov 15, 2023",
+    date: "Mar 12, 2023",
     photoIndex: 1,
-    title: "We Clicked ❤️",
-    trivia: "The day we clicked and everything changed. You smiled, and I knew. 💕"
-  },
-  {
-    date: "Dec 25, 2023",
-    photoIndex: 5,
-    title: "First Christmas 🎄",
-    trivia: "Our first Christmas together. The best gift was you. 🎁"
-  },
-  {
-    date: "Feb 14, 2024",
-    photoIndex: 10,
-    title: "Valentine's Day 💝",
-    trivia: "You made this day perfect. Every moment with you is magical. ✨"
-  },
-  {
-    date: "Mar 20, 2024",
-    photoIndex: 15,
-    title: "Spring Together 🌸",
-    trivia: "Walking through the cherry blossoms, hand in hand. Spring never felt so warm. 🌷"
-  },
-  {
-    date: "May 5, 2024",
-    photoIndex: 20,
-    title: "Adventure Time 🗺️",
-    trivia: "Our first road trip! Getting lost was the best part because I was with you. 🚗"
-  },
-  {
-    date: "Jul 10, 2024",
-    photoIndex: 25,
-    title: "Summer Nights 🌙",
-    trivia: "Stargazing on the beach. You pointed out constellations, I just stared at you. ⭐"
-  },
-  {
-    date: "Aug 15, 2024",
-    photoIndex: 28,
-    title: "Concert Magic 🎵",
-    trivia: "Dancing in the rain at that music festival. Our favorite song playing, pure magic! 🎸"
-  },
-  {
-    date: "Sep 1, 2024",
-    photoIndex: 30,
-    title: "Cooking Disaster 👨‍🍳",
-    trivia: "We tried to cook pasta and burned everything. Ended up ordering pizza and laughing! 🍕"
-  },
-  {
-    date: "Oct 10, 2024",
-    photoIndex: 32,
-    title: "Halloween Fun 🎃",
-    trivia: "Our matching costumes were the best! You made even trick-or-treating romantic. 🍬"
-  },
-  {
-    date: "Oct 31, 2024",
-    photoIndex: 33,
-    title: "Cozy Autumn 🍂",
-    trivia: "Wrapped in blankets, hot cocoa, old movies. Perfect lazy Sunday with you. ☕"
-  },
-  {
-    date: "Nov 20, 2024",
-    photoIndex: 34,
-    title: "First Snow ❄️",
-    trivia: "Making snow angels and having snowball fights. You hit me right in the face! ⛄"
-  },
-  {
-    date: "Dec 1, 2024",
-    photoIndex: 35,
-    title: "Holiday Lights 🎄",
-    trivia: "Walking through the Christmas market. The lights in your eyes outshone them all. ✨"
-  },
-  {
-    date: "Dec 24, 2024",
-    photoIndex: 36,
-    title: "Christmas Eve 🎅",
-    trivia: "Building gingerbread houses and failing miserably. But we had so much fun! 🏠"
-  },
-  {
-    date: "Dec 31, 2024",
-    photoIndex: 8,
-    title: "New Year's Kiss 🎆",
-    trivia: "Countdown to midnight. The fireworks were beautiful, but your kiss was better. 💋"
-  },
-  {
-    date: "Jan 14, 2025",
-    photoIndex: 11,
-    title: "Winter Getaway 🏔️",
-    trivia: "That cabin in the mountains. Fireplace, board games, just us two. Heaven. 🔥"
-  },
-  {
-    date: "Jan 28, 2025",
-    photoIndex: 13,
-    title: "Movie Marathon 🎬",
-    trivia: "Eight movies in one day! You fell asleep on my shoulder during the fifth one. 😴"
-  },
-  {
-    date: "Feb 10, 2025",
-    photoIndex: 17,
-    title: "This Moment 💕",
-    trivia: "Right now, creating this memory lane for you. Can't wait to add more memories! 🌟"
+    title: "We met for the first time ❤️",
+    trivia: "The day we met and everything changed. You smiled, and I knew. 💕"
   },
   
-  // ADD MORE MEMORIES BELOW:
+  // 📸 PHOTO 2
+  {
+    date: "May 19, 2024",
+    photoIndex: 2,
+    title: "First surprise 🎄",
+    trivia: "Our first surprise for you. The best gift was you. 🎁"
+  },
+  
+  // 📸 PHOTO 3
+  {
+    date: "June 26, 2024",
+    photoIndex: 3,
+    title: "First staycation 💝",
+    trivia: "You made this day perfect. Every moment with you is magical. ✨"
+  },
+  
+  // 📸 PHOTO 4
+  {
+    date: "Aug 29, 2024",
+    photoIndex: 4,
+    title: "First Movie Together 🎥",
+    trivia: "Our first movie together. Getting lost in your eyes was the best part because I was with you. 🫂"
+  },
+  
+  // 📸 PHOTO 5
+  {
+    date: "Dec 29, 2024",
+    photoIndex: 5,
+    title: "First Home Visit — Things Got Fast, Didn’t They? 🏡⚡",
+    trivia: "We were trying to do *everything* faster — moving ahead without saying it out loud. If you know, you know. 😉"
+
+  },
+  
+  // 📸 PHOTO 6
+  {
+    date: "May 20, 2025",
+    photoIndex: 6,
+    title: "First Date — Checked In, Checked the Vibe 😉",
+    trivia: "Stayed at Ginger, ended up doing DNR at Boho… let’s just say the plan was simple — the night wasn’t. If you know, you know 😏"
+
+  },
+  
+  // 📸 PHOTO 7
+  {
+    date: "Aug 18, 2025",
+    photoIndex: 7,
+    title: "Her Birthday — Low-Key, High-Nerve 😅🎂",
+    trivia: "With siblings all around, we were low-key tensed the whole time… but somehow still laughed, watched together, and quietly enjoyed *her* day. Worth every nervous glance 🌟"
+  },
+  
+  // 📸 PHOTO 8
+  {
+    date: "Jan 05, 2026",
+    photoIndex: 8,
+    title: "Her Turn — Home Visit, Family Edition 🏠💛",
+    trivia: "She took her time with my mom, eased right into the house… and before we knew it, it felt less like a visit and more like quiet family time. Soft moments, no rush — just us. 😋"
+  },
+  
+  // ADD MORE MEMORIES BELOW (remember to increment photoIndex and add corresponding photos):
   // {
   //   date: "Your Date",
   //   photoIndex: 15,  // Use any number from 1-36

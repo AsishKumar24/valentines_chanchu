@@ -11,13 +11,25 @@ export default function MemoryLane() {
     <div className="min-h-screen w-full bg-black flex flex-col items-center p-8 pt-20 pb-24 relative">
       {/* Memory Lane Heading */}
       <motion.h1
-        className={`text-4xl lg:text-7xl font-bold mb-16 text-white ${playfairDisplay.className}`}
+        className={`text-4xl lg:text-7xl font-bold mb-4 text-white ${playfairDisplay.className}`}
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
         Our Memory Lane 💕
       </motion.h1>
+
+      {/* PS Hint Box */}
+      <motion.div
+        className="mb-8 text-center"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.5, duration: 1 }}
+      >
+        <p className="text-pink-300/80 text-sm lg:text-base italic">
+          P.S. Click on the photos to reveal our memories 📸✨
+        </p>
+      </motion.div>
 
       {/* 3D Carousel Container */}
       <div className="w-full max-w-6xl mt-4 flex-grow flex items-start justify-center">

@@ -171,6 +171,11 @@ export default function ValentinesProposal() {
                 No, I won&apos;t 😢
               </button>
             </div>
+            
+            {/* Playful PS */}
+            <p className="text-pink-300/70 text-sm lg:text-base italic mt-6">
+              P.S. Try saying no... I dare you 😏
+            </p>
           </motion.div>
         )}
         {step === 3 && (
